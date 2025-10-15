@@ -27,7 +27,7 @@ class LoginServiceApplicationTests {
         assertFalse(lst.isEmpty());
 
 	}
-    //test find by pincode
+    //test find by pincode.
 
     @Test
     public void findByPincode(){
